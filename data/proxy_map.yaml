@@ -1,0 +1,53 @@
+# =============================================================================
+# Master proxy index map
+# -----------------------------------------------------------------------------
+# When an asset has fewer than `monte_carlo.min_history_years` of usable price
+# history, the Monte Carlo engine substitutes one of the proxy indices below so
+# that long-horizon simulations remain possible.
+#
+# Lookup logic (see core/classifier.py -> assign_proxy):
+#   1. Match on (asset_class, region) if a specific key exists.
+#   2. Otherwise fall back to the `default` entry for that asset_class.
+#   3. If the asset_class itself is unknown, use top-level `default`.
+#
+# Every proxy below was chosen for a long, liquid, 10y+ history. Extend freely;
+# this file is read once at startup and never requires code changes.
+# =============================================================================
+
+default: URTH   # absolute fallback (iShares MSCI World)
+
+equity:
+  default: URTH
+  us_large_cap: SPY        # S&P 500
+  us_small_cap: IWM        # Russell 2000
+  us: SPY
+  europe: VGK              # Vanguard FTSE Europe
+  emerging_markets: EEM    # iShares MSCI EM
+  asia_pacific: AAXJ       # iShares MSCI All Country Asia ex-Japan
+  japan: EWJ               # iShares MSCI Japan
+  global: URTH             # iShares MSCI World
+
+fixed_income:
+  default: AGG             # iShares Core US Aggregate Bond
+  us_government: IEF       # iShares 7-10yr Treasury
+  us_corporate: LQD        # iShares Investment Grade Corp
+  high_yield: HYG          # iShares High Yield Corp
+  emerging_markets: EMB    # iShares JPM EM Bond
+  global: BWX              # SPDR Bloomberg Intl Treasury
+
+real_estate:
+  default: VNQ             # Vanguard Real Estate (US REIT)
+  global: RWO             # SPDR Dow Jones Global Real Estate
+
+commodity:
+  default: DJP             # iPath Bloomberg Commodity (broad)
+  broad: DJP
+  gold: GLD               # SPDR Gold Shares
+  energy: XLE             # Energy Select Sector SPDR
+  precious_metals: GLD
+
+alternative:
+  default: QAI             # IQ Hedge Multi-Strategy
+
+cash:
+  default: "^IRX"         # 13-week T-bill yield

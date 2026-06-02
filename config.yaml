@@ -1,0 +1,61 @@
+# =============================================================================
+# Portfolio App - user-configurable settings
+# Edit values here; no code changes required.
+# =============================================================================
+
+reporting:
+  # Currency that the total portfolio value and all monetary figures are
+  # expressed in. Any value entered for a holding is interpreted as being in
+  # THIS currency. Must be an ISO 4217 code that Yahoo Finance has FX pairs for
+  # (e.g. CHF, USD, EUR, GBP, JPY).
+  currency: CHF
+
+benchmark:
+  # Default benchmark. Users can override this in the UI with any ticker.
+  # URTH = iShares MSCI World ETF.
+  default_ticker: URTH
+
+  # Risk-free instrument used ONLY for CAPM-implied expected returns on the
+  # efficient frontier. ^IRX = 13-week US Treasury bill yield. This is disclosed
+  # in the UI wherever it is used.
+  risk_free_ticker: "^IRX"
+
+cache:
+  directory: cache
+  # Price history older than this many hours is re-fetched (roughly one
+  # trading day, so an app opened repeatedly in a day makes no extra calls).
+  price_ttl_hours: 24
+  # Asset metadata / classification is re-fetched after this many days.
+  metadata_ttl_days: 7
+  # ISIN -> ticker resolutions are cached for this many days.
+  resolution_ttl_days: 30
+
+fetch:
+  # Default lookback window when downloading price history (years).
+  history_years: 10
+  # Maximum number of tickers per batched yfinance download call.
+  max_batch_size: 50
+  # Optional OpenFIGI API key. Leave null to use the keyless tier
+  # (lower rate limits). A key raises limits and batch sizes.
+  openfigi_api_key: null
+
+monte_carlo:
+  default_paths: 10000
+  default_horizon_years: 10
+  # Minimum years of usable history before an asset is mapped to a proxy index.
+  min_history_years: 10
+
+analytics:
+  var_confidence: 0.95        # used for VaR / CVaR
+  rolling_window_days: 252    # ~1 trading year for rolling metrics
+  trading_days_per_year: 252
+
+ai:
+  # AI portfolio report. The key is NEVER entered in the app: for direct use,
+  # set GEMINI_API_KEY in Streamlit secrets or the environment. For a public
+  # deployment where the key must stay server-side, set provider: proxy and
+  # point proxy_url at your backend (the deferred hosted-proxy / Option 2).
+  enabled: true
+  provider: gemini            # 'gemini' (direct key) or 'proxy' (backend holds key)
+  model: gemini-1.5-flash     # set to a current Gemini model as needed
+  proxy_url: null

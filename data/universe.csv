@@ -1,0 +1,61 @@
+ticker,name,asset_class,country,gics_sector
+SPY,SPDR S&P 500 ETF,equity,United States,
+IWM,iShares Russell 2000 ETF,equity,United States,
+QQQ,Invesco Nasdaq 100 ETF,equity,United States,
+VGK,Vanguard FTSE Europe ETF,equity,Europe,
+EWJ,iShares MSCI Japan ETF,equity,Japan,
+EEM,iShares MSCI Emerging Markets ETF,equity,Emerging Markets,
+URTH,iShares MSCI World ETF,equity,Global,
+AAXJ,iShares MSCI Asia ex-Japan ETF,equity,Asia Pacific,
+XLE,Energy Select Sector SPDR,equity,United States,Energy
+XLK,Technology Select Sector SPDR,equity,United States,Information Technology
+XLF,Financial Select Sector SPDR,equity,United States,Financials
+XLV,Health Care Select Sector SPDR,equity,United States,Health Care
+VNQ,Vanguard Real Estate ETF,real_estate,United States,
+RWO,SPDR Dow Jones Global Real Estate ETF,real_estate,Global,
+AGG,iShares Core US Aggregate Bond ETF,fixed_income,United States,
+IEF,iShares 7-10 Year Treasury ETF,fixed_income,United States,
+LQD,iShares Investment Grade Corporate Bond ETF,fixed_income,United States,
+HYG,iShares High Yield Corporate Bond ETF,fixed_income,United States,
+TIP,iShares TIPS Bond ETF,fixed_income,United States,
+EMB,iShares JP Morgan EM Bond ETF,fixed_income,Emerging Markets,
+BNDX,Vanguard Total International Bond ETF,fixed_income,Global,
+GLD,SPDR Gold Shares,commodity,Global,
+SLV,iShares Silver Trust,commodity,Global,
+DBC,Invesco DB Commodity Index ETF,commodity,Global,
+QAI,IQ Hedge Multi-Strategy ETF,alternative,Global,
+AAPL,Apple Inc.,equity,United States,Information Technology
+MSFT,Microsoft Corporation,equity,United States,Information Technology
+NVDA,NVIDIA Corporation,equity,United States,Information Technology
+GOOGL,Alphabet Inc.,equity,United States,Communication Services
+META,Meta Platforms Inc.,equity,United States,Communication Services
+AMZN,Amazon.com Inc.,equity,United States,Consumer Discretionary
+TSLA,Tesla Inc.,equity,United States,Consumer Discretionary
+HD,Home Depot Inc.,equity,United States,Consumer Discretionary
+JPM,JPMorgan Chase & Co.,equity,United States,Financials
+BAC,Bank of America Corp.,equity,United States,Financials
+JNJ,Johnson & Johnson,equity,United States,Health Care
+PFE,Pfizer Inc.,equity,United States,Health Care
+XOM,Exxon Mobil Corporation,equity,United States,Energy
+CVX,Chevron Corporation,equity,United States,Energy
+PG,Procter & Gamble Co.,equity,United States,Consumer Staples
+KO,Coca-Cola Company,equity,United States,Consumer Staples
+CAT,Caterpillar Inc.,equity,United States,Industrials
+BA,Boeing Company,equity,United States,Industrials
+NEE,NextEra Energy Inc.,equity,United States,Utilities
+AMT,American Tower Corporation,equity,United States,Real Estate
+NESN.SW,Nestle SA,equity,Switzerland,Consumer Staples
+ROG.SW,Roche Holding AG,equity,Switzerland,Health Care
+NOVN.SW,Novartis AG,equity,Switzerland,Health Care
+ASML.AS,ASML Holding NV,equity,Netherlands,Information Technology
+MC.PA,LVMH,equity,France,Consumer Discretionary
+AIR.PA,Airbus SE,equity,France,Industrials
+SAP.DE,SAP SE,equity,Germany,Information Technology
+SIE.DE,Siemens AG,equity,Germany,Industrials
+SHEL.L,Shell plc,equity,United Kingdom,Energy
+AZN.L,AstraZeneca plc,equity,United Kingdom,Health Care
+HSBA.L,HSBC Holdings plc,equity,United Kingdom,Financials
+ULVR.L,Unilever plc,equity,United Kingdom,Consumer Staples
+7203.T,Toyota Motor Corporation,equity,Japan,Consumer Discretionary
+0700.HK,Tencent Holdings Ltd.,equity,Hong Kong,Communication Services
+9988.HK,Alibaba Group Holding Ltd.,equity,Hong Kong,Consumer Discretionary

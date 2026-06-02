@@ -1,0 +1,47 @@
+# =============================================================================
+# Named historical stress scenarios
+# -----------------------------------------------------------------------------
+# Each scenario applies a per-asset-class return shock to current holdings,
+# matched via their classification. Figures are STYLISED approximations of the
+# peak-to-trough (or full-period) moves and are illustrative, not precise.
+# Human-editable: add scenarios or adjust shocks without touching code.
+# Asset classes: equity, fixed_income, real_estate, commodity, alternative,
+# cash, other. Missing classes are treated as a 0% shock.
+# =============================================================================
+
+scenarios:
+  - id: gfc_2008
+    name: "Global Financial Crisis (2008-09)"
+    description: "Approximate peak-to-trough moves, roughly Oct 2007 to Mar 2009."
+    shocks:
+      equity: -0.50
+      fixed_income: 0.05
+      real_estate: -0.65
+      commodity: -0.35
+      alternative: -0.20
+      cash: 0.0
+      other: -0.30
+
+  - id: covid_2020
+    name: "COVID-19 Crash (Feb-Mar 2020)"
+    description: "The acute drawdown from ~19 Feb to ~23 Mar 2020."
+    shocks:
+      equity: -0.34
+      fixed_income: 0.02
+      real_estate: -0.40
+      commodity: -0.30
+      alternative: -0.15
+      cash: 0.0
+      other: -0.25
+
+  - id: rate_shock_2022
+    name: "Rate Shock (2022)"
+    description: "Calendar-year 2022, when rising rates hit both stocks and bonds."
+    shocks:
+      equity: -0.18
+      fixed_income: -0.13
+      real_estate: -0.25
+      commodity: 0.16
+      alternative: -0.05
+      cash: 0.01
+      other: -0.10
