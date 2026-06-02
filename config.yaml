@@ -57,5 +57,5 @@ ai:
   # point proxy_url at your backend (the deferred hosted-proxy / Option 2).
   enabled: true
   provider: gemini            # 'gemini' (direct key) or 'proxy' (backend holds key)
-  model: gemini-1.5-flash     # set to a current Gemini model as needed
+  model: gemini-2.5-flash     # set to a current Gemini model as needed
   proxy_url: null
