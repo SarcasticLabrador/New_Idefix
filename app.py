@@ -4,7 +4,11 @@ Deliberately thin: it loads configuration, constructs the long-lived core
 resources (cache, fetcher, resolver, proxy map), handles navigation, and wires
 the page components together. All real logic lives in core/ and ui/.
 """
+
 from __future__ import annotations
+
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from pathlib import Path
 
