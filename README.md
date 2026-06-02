@@ -1,10 +1,9 @@
 # Portfolio Analytics App
 
-A locally-run web application for analysing and forward-simulating an investment
-portfolio. Built with Streamlit and Yahoo Finance data. No coding required to use
-it — install once, then run.
+A locally-run web application for analysing, modifying, and simulating your investment
+portfolio. Built with Streamlit and Yahoo Finance data. No coding required to use.
 
-## What it does (target scope)
+## What it does
 
 **Current portfolio:** total value, currency split, asset-class split, up to
 five years of value history, risk ratios (tracking error, information ratio,
