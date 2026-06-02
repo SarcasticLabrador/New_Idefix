@@ -1,0 +1,17 @@
+# Runtime cache (fully disposable - delete to force a clean re-fetch)
+cache/prices/
+cache/metadata/
+cache/resolutions/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store

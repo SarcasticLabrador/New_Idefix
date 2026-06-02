@@ -1,0 +1,18 @@
+# ---- Core runtime ----
+streamlit>=1.50
+yfinance>=0.2.40
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+PyYAML>=6.0
+requests>=2.31
+pyarrow>=14.0          # parquet engine for the price cache
+
+# ---- Analytics ----
+PyPortfolioOpt>=1.5.5  # efficient frontier / mean-variance optimisation (Phase 4)
+
+# ---- Charts ----
+plotly>=5.18
+
+# ---- Export (Phase 8) ----
+reportlab>=4.0         # PDF report generation
