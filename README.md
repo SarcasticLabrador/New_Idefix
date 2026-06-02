@@ -60,32 +60,6 @@ Downloaded data is cached under `cache/` so reopening the app during the day
 makes no extra calls. The cache is fully disposable — delete the folder to force
 a clean re-fetch.
 
-## Build status
-
-- [x] **Phase 1 — Core data layer** (config, cache, fetcher, resolver,
-      classifier, portfolio model, proxy map)
-- [x] **Phase 2 — Portfolio input & overview UI** (entry form with
-      validation, value + currency split + asset-class split, value-history
-      chart, navigation, coverage notice)
-- [x] **Phase 3 — Risk & analytics** (drawdown + duration, VaR/CVaR,
-      rolling volatility, tracking error / information ratio / beta vs a
-      user benchmark, correlation matrix and diversification ratio)
-- [x] **Phase 4 — Efficient frontier** (CAPM-implied expected returns with
-      dynamic ^IRX risk-free, Ledoit-Wolf covariance, mean-variance frontier
-      with current / min-variance / tangency points)
-- [x] **Phase 5 — Monte Carlo** (correlated multivariate-normal simulation via
-      Cholesky of the historical covariance, proxy-index fallback for
-      short-history holdings, percentile fan chart with historical overlay)
-- [x] **Phase 6 — Workbench** (curated-universe search/filter by asset class,
-      country, GICS sector and ratios; target-weight editing with pro-rata
-      rebalancing; before/after comparison across all metrics)
-- [x] **Phase 7 — Scenario analysis** (named historical stress scenarios and
-      a custom asset-class shock tool)
-- [x] **AI portfolio report** (opt-in; narrates pre-computed metrics, never
-      invents numbers; key read from secrets/env, never entered in the app)
-- [x] **Phase 8 — Export & polish** (CSV holdings/metrics, PDF report,
-      session-based save & compare of portfolio versions)
-
 ## AI report & deployment
 
 The AI report is optional and off until a key is provided. The key is **never**
